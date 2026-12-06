@@ -1,0 +1,358 @@
+[
+  {
+    "path": "assets/audio/animals/CREDITS.json",
+    "accepted_sha256": [
+      "703f0c898fb3fcd6202643d81ddfc93a6e7e4ebc819d7271f530a600bb92b100"
+    ],
+    "baseline_sha256": null,
+    "patch_sha256": "c34aa8ab50d534a83218b7ae67d937278e33123edf3135649c3e461ec5544338"
+  },
+  {
+    "path": "assets/audio/animals/animals.json",
+    "accepted_sha256": [
+      "5e4469b83de3f2923fe5c2d466a8e175e1f95fba3b176e8f4322872684af5e98"
+    ],
+    "baseline_sha256": null,
+    "patch_sha256": "45bf07d39311cb23172195298fb82cd0d2fab59b97055429d20b731bee49b270"
+  },
+  {
+    "path": "assets/audio/animals/frog.mp3",
+    "accepted_sha256": [],
+    "baseline_sha256": null,
+    "patch_sha256": "3688357f0736cd4b2e88b74b1df4783ee11ce01b01ba9128c3dacc7448c7cfe2"
+  },
+  {
+    "path": "assets/audio/animals/mosquito.mp3",
+    "accepted_sha256": [],
+    "baseline_sha256": null,
+    "patch_sha256": "f703756798a39b53bc045876ba3e7a8747c503a0fa68a6ec45c62240e0f03fae"
+  },
+  {
+    "path": "assets/audio/animals/sheep.mp3",
+    "accepted_sha256": [],
+    "baseline_sha256": null,
+    "patch_sha256": "abaccf177a7c31494b64d1976421508f45fa4b8529e58ded85304ac6f7bb2766"
+  },
+  {
+    "path": "assets/data/english_examples.json",
+    "accepted_sha256": [],
+    "baseline_sha256": null,
+    "patch_sha256": "d32fa932af594cb6237c1b62645ebb38c0ee13ef21759f41323355c7f0e6890c"
+  },
+  {
+    "path": "assets/data/words.json",
+    "accepted_sha256": [
+      "6a4b4d259b8afab47069e2787dd99c6ce850d4536185d8ff0315abdfb7b5a80d"
+    ],
+    "baseline_sha256": null,
+    "patch_sha256": "304a31ae62f5818742fddbf8a938b3e8182c44d4488f10be439e6adc193184a3"
+  },
+  {
+    "path": "backend/database/upgrade_2026_11_23_animal_pictures.sql",
+    "accepted_sha256": [],
+    "baseline_sha256": null,
+    "patch_sha256": "db7f3ac9df0ce9fd22f0f5d763ee647136bd55bb7b15c4a90e33de0e8359961a"
+  },
+  {
+    "path": "backend/igiya/api/activity_lessons.php",
+    "accepted_sha256": [],
+    "baseline_sha256": null,
+    "patch_sha256": "329af8e8b24354b6af2479b1facbd88c594469a9ab5b21e5ee9169823167c6a8"
+  },
+  {
+    "path": "backend/igiya/api/admin.php",
+    "accepted_sha256": [
+      "c7c4d999e94ecc8f27be4af6a5311c17ac6a56e2eec18a71e6e1ffbaa47214bf",
+      "11fd58cbcd27792d3a45778f95cff8f2108033676cdc00ce8f2529ff95a1334c"
+    ],
+    "baseline_sha256": "c7c4d999e94ecc8f27be4af6a5311c17ac6a56e2eec18a71e6e1ffbaa47214bf",
+    "patch_sha256": "dcc70b1cacbf4fd915fab1feaa03937d2457f9193896c5f1334830bba53da76c"
+  },
+  {
+    "path": "backend/igiya/api/library.php",
+    "accepted_sha256": [],
+    "baseline_sha256": null,
+    "patch_sha256": "d7df173b29a1ee518c6ba1b170599d6b68fb92f3683d6f4f48762367efa434fd"
+  },
+  {
+    "path": "backend/igiya/api/progress_lib.php",
+    "accepted_sha256": [
+      "b91c498975becd9b69eac8aadab01a0bf1f30f34ce60bb9520cd025f609de74b"
+    ],
+    "baseline_sha256": "b91c498975becd9b69eac8aadab01a0bf1f30f34ce60bb9520cd025f609de74b",
+    "patch_sha256": "070c745dfd85b7a98aec802cb239133adf08ada10920aa9a226d1019ad162133"
+  },
+  {
+    "path": "backend/igiya/api/recorder.php",
+    "accepted_sha256": [
+      "1c035a04ae8c7f4cf2de7c9a841aeecacf40d6a74a5b8756df3eb2b54678da2d"
+    ],
+    "baseline_sha256": null,
+    "patch_sha256": "90f8bb6d2f7c66004a7d9ffe2054e31dea9862403c38d686d0119ba6c51b2f85"
+  },
+  {
+    "path": "backend/igiya/api/recordings_lib.php",
+    "accepted_sha256": [
+      "27dcff5fd809a0c2e6ac153fdd2ee0dea2490cbad43b1307aad811b00e13d8a0"
+    ],
+    "baseline_sha256": null,
+    "patch_sha256": "315ac1d11dbdfc2695775d38be32e7d5689da35da6f12ce973e52e6bee4b54a2"
+  },
+  {
+    "path": "backend/igiya/api/version.php",
+    "accepted_sha256": [
+      "82e766d4c8f039eaf94dfef61919f65b683d4782febdc11854e5c778bcde491a"
+    ],
+    "baseline_sha256": null,
+    "patch_sha256": "033c34d3f2602c2bb4630b226f70e5331d4879bef3d94e3906ece711b99ab4cd"
+  },
+  {
+    "path": "backend/igiya/api/word_bank_lib.php",
+    "accepted_sha256": [],
+    "baseline_sha256": null,
+    "patch_sha256": "4f4dcdf929e3500833b6b9face2c754d8b27af9ecb791e757a4645bff1ed791c"
+  },
+  {
+    "path": "backend/igiya/data/pangasinan_words.json",
+    "accepted_sha256": [
+      "85b3ff2c97ab1889152087797d2e98edd1623b2f35136d8d09d463cdae4922dd"
+    ],
+    "baseline_sha256": null,
+    "patch_sha256": "91f00ba44ffc0c9893352309aa74bdf06da991b5b50ec4845aba41351f7b1a8b"
+  },
+  {
+    "path": "backend/igiya/data/word_bank.json",
+    "accepted_sha256": [],
+    "baseline_sha256": null,
+    "patch_sha256": "0a2521f14c7c8a1d79439b8d1d8d1107a89fc1ed2d5450b3da87e6e742f7afb1"
+  },
+  {
+    "path": "backend/igiya/record/studio.js",
+    "accepted_sha256": [
+      "22745419eaec105771e21a299bf8b4b7044f0c629465f519f6264d73bf31839e"
+    ],
+    "baseline_sha256": null,
+    "patch_sha256": "921b16c26355f40e3fea9bd6e106884c1160e30f46f6906a7bcdd45db23966e9"
+  },
+  {
+    "path": "docs/WORD_BANK.md",
+    "accepted_sha256": [],
+    "baseline_sha256": null,
+    "patch_sha256": "0c60e0280a2c67e4ec6ac7ed26935dada7645bed6d30de532ba37414f078e100"
+  },
+  {
+    "path": "lib/models/word_bank_models.dart",
+    "accepted_sha256": [],
+    "baseline_sha256": null,
+    "patch_sha256": "0dd461daed6e0ef720383686c8f47682214264ea4d06ab72bcb21ef40a37f6a8"
+  },
+  {
+    "path": "lib/screens/admin/admin_activity_lessons_screen.dart",
+    "accepted_sha256": [
+      "512d23b8da8a4d624bdfdeab0993c8a41b7f1d4f3806f6d31bed6bc1c8dc7bfa"
+    ],
+    "baseline_sha256": null,
+    "patch_sha256": "b0524cdd5e8127de7cd06afdac00e990508e34e2a6ffc89f3553043f6f790e09"
+  },
+  {
+    "path": "lib/screens/admin/admin_dashboard_screen.dart",
+    "accepted_sha256": [
+      "4d6ccfa852f4409d8962a85f91f6d3e1728bb94f0bfd9d9920bb55842d61ac58",
+      "cec38d1e48e57de7f60145897ea1f7bbd61ae5bb1c87ebd007c1da07ef9cb017"
+    ],
+    "baseline_sha256": "4d6ccfa852f4409d8962a85f91f6d3e1728bb94f0bfd9d9920bb55842d61ac58",
+    "patch_sha256": "d4ed8b6d58b959224e18a6a1cbc43ed8456247a45dfb5378c2ce99622ede204f"
+  },
+  {
+    "path": "lib/screens/admin/admin_student_screen.dart",
+    "accepted_sha256": [
+      "5dd70de1f044a51632f9eb28904e88e2aa12372220fa79579d1e0ad9a116d770"
+    ],
+    "baseline_sha256": "5dd70de1f044a51632f9eb28904e88e2aa12372220fa79579d1e0ad9a116d770",
+    "patch_sha256": "62cae8b162bb05fc712e9d9a53cd3572bd7c93756acf0b4173ede5a71ffa9dc3"
+  },
+  {
+    "path": "lib/screens/admin/admin_word_bank_screen.dart",
+    "accepted_sha256": [],
+    "baseline_sha256": null,
+    "patch_sha256": "f3b593b66194a5742e1ac4697a7d83d385f7d2b0b6c4807ad7920870ad28c929"
+  },
+  {
+    "path": "lib/screens/animal_sounds_screen.dart",
+    "accepted_sha256": [
+      "4aec8775465e9620662b815863b0cfc651d0e44c3d08230dc548fe24e65ccdf1",
+      "8939a096de228ba930a34529a617832da1f7ea56031e104d1439074098ff8261"
+    ],
+    "baseline_sha256": "4aec8775465e9620662b815863b0cfc651d0e44c3d08230dc548fe24e65ccdf1",
+    "patch_sha256": "61c8a8bc1f53bfee9982a338437fbef38fa94e9cb922ce1304f0353a5f8cb40c"
+  },
+  {
+    "path": "lib/screens/build_word_screen.dart",
+    "accepted_sha256": [
+      "4420378f275a1e651db53c728078f749b64c8a844e91bb4b145b1782d6f07005"
+    ],
+    "baseline_sha256": "4420378f275a1e651db53c728078f749b64c8a844e91bb4b145b1782d6f07005",
+    "patch_sha256": "0d7213663a827197c0a23ba577bb048419a8294f6683d2f987a0dd6648c6edf0"
+  },
+  {
+    "path": "lib/screens/home_screen.dart",
+    "accepted_sha256": [
+      "b7d3f58fbb5fbbe1133c5925ecd4dd4586782e4e4b13e3d09370179a829183c5"
+    ],
+    "baseline_sha256": null,
+    "patch_sha256": "fd6e4d65d613d8131dc3d9af9e01dd2e17b861800a7f06d5d4519a5a254c9ba1"
+  },
+  {
+    "path": "lib/screens/listen_find_screen.dart",
+    "accepted_sha256": [
+      "38509aae546ed9c0485ed17c15747957c88e3afa7e027e46fb332ea60fcc3acc"
+    ],
+    "baseline_sha256": "38509aae546ed9c0485ed17c15747957c88e3afa7e027e46fb332ea60fcc3acc",
+    "patch_sha256": "681507f7f20cbf3de4eb5c07847155681d64c3a73ec65415922895d357cb056b"
+  },
+  {
+    "path": "lib/screens/login_screen.dart",
+    "accepted_sha256": [
+      "6bde90b22caaedf429d75409c1dcc36425a9815beb5798618754ee63f9282ef0"
+    ],
+    "baseline_sha256": null,
+    "patch_sha256": "72793b8ab0bfe7813a9f92b66c8f9f5ba1d59046895d8e8e8813b6d787862729"
+  },
+  {
+    "path": "lib/screens/map_level_screen.dart",
+    "accepted_sha256": [
+      "15670fef388a924b388214931f9911c72fe0ed2b54a275364799847752f62811",
+      "bd63f9ef337ce1dc915b8ed7ed9b6f8313ac6bde09080ae40d0ab3286485955b"
+    ],
+    "baseline_sha256": "15670fef388a924b388214931f9911c72fe0ed2b54a275364799847752f62811",
+    "patch_sha256": "05398d24fba7c212091b2027c900a3c467263a69a7edf6ce1e11173d8fd43283"
+  },
+  {
+    "path": "lib/screens/memory_match_screen.dart",
+    "accepted_sha256": [
+      "a5369aab4a6d8317e73a34c4e25a308bf4d05bbad055f1ce4ffcaa96f480aea3"
+    ],
+    "baseline_sha256": "a5369aab4a6d8317e73a34c4e25a308bf4d05bbad055f1ce4ffcaa96f480aea3",
+    "patch_sha256": "e670c891ab1713b3c79617dd9e5d511778b7cbc8cd46a914049e7b515dcebdcc"
+  },
+  {
+    "path": "lib/screens/progress_screen.dart",
+    "accepted_sha256": [
+      "ed6db76009be9c2e34508edf677c8b473590269b6e5d786b5739268911e81045"
+    ],
+    "baseline_sha256": null,
+    "patch_sha256": "0515f0b89a0aa49fd7969dfd4cdba8d6590ef1891700b32efa1eb55506ffa441"
+  },
+  {
+    "path": "lib/screens/quiz_screen.dart",
+    "accepted_sha256": [
+      "e014b2dfcf591bd89ac94d05055d1c2383598437bca6deeac55a857e84d84399"
+    ],
+    "baseline_sha256": "e014b2dfcf591bd89ac94d05055d1c2383598437bca6deeac55a857e84d84399",
+    "patch_sha256": "2a36a60de2858d7666945dbb66459b5cd642c6ba7621d14117e4d183a74b2de6"
+  },
+  {
+    "path": "lib/screens/say_it_screen.dart",
+    "accepted_sha256": [
+      "f7f0ea07344ec6c2e244dc6aaeed5fd4b869c1de0214f24134486c3330f9c261",
+      "1f46ac7d7b93aa48606c77a6a4c2f949983ac823e3f08242bf204953d9a8dad1"
+    ],
+    "baseline_sha256": "f7f0ea07344ec6c2e244dc6aaeed5fd4b869c1de0214f24134486c3330f9c261",
+    "patch_sha256": "cac3deff311bfec6eb3c29bf011d4e6767587da3ed47bec093cffa324f3bda25"
+  },
+  {
+    "path": "lib/screens/smart_review_screen.dart",
+    "accepted_sha256": [
+      "166ba00ac03983265d243b19d8563259d50f56ad5be50ce55b89ece9adee5285"
+    ],
+    "baseline_sha256": null,
+    "patch_sha256": "7548cbb0fc20022dcfa3bfbf25d26622e5819d7d9a30f6592a13d2a6616e0d4c"
+  },
+  {
+    "path": "lib/screens/word_card_screen.dart",
+    "accepted_sha256": [
+      "c54e08b15208fe5cf8d7b7ec3615b434b16cdfc8e81434272e7689b0c54f80ca",
+      "df5c620aec7b42c1ee7fa9aaac8adcc43eb42f9f7a589dfdc6a6ef0e3f64bd0e",
+      "e02314d3adf4aa167d7d5e0b7cb5f0d8bd3b415a9961b6040029bb291f70e721"
+    ],
+    "baseline_sha256": "c54e08b15208fe5cf8d7b7ec3615b434b16cdfc8e81434272e7689b0c54f80ca",
+    "patch_sha256": "dbff97b1ccf2b4760e536657ca51162b24d7168d27cca121f21ee61a2610731d"
+  },
+  {
+    "path": "lib/screens/word_map_screen.dart",
+    "accepted_sha256": [
+      "069ede49c8e4c01760d176012829c3801e9ab417f078419510f66551feb732ef",
+      "c5e0ad6b0eca5add608b2584829eea5b832ca3c88bbf554f60a64bc01e877b55"
+    ],
+    "baseline_sha256": "069ede49c8e4c01760d176012829c3801e9ab417f078419510f66551feb732ef",
+    "patch_sha256": "b16b43d936d9890fdb5362049bc507d414b915c7aa1adf563af270ad9b7fc9d7"
+  },
+  {
+    "path": "lib/screens/yes_no_screen.dart",
+    "accepted_sha256": [
+      "cc4959adef36c5da794098779a6f5dd21c8eec08d6562ed693c6410fe38aef39",
+      "0602708d38732b10710557c8b0492b8d2d81db268e4fcfb196920787fdc2256e"
+    ],
+    "baseline_sha256": "cc4959adef36c5da794098779a6f5dd21c8eec08d6562ed693c6410fe38aef39",
+    "patch_sha256": "ade1acd96a42ae6ee55b005fea6cd8d71e8d3b1b7d2dc75e5329ce460dbb3462"
+  },
+  {
+    "path": "lib/services/activity_assignment_filter.dart",
+    "accepted_sha256": [],
+    "baseline_sha256": null,
+    "patch_sha256": "696b7f9409b27a4558dbbef8ed251ebc65b77419fe23ff292cf6d55742ecb9ee"
+  },
+  {
+    "path": "lib/services/api_service.dart",
+    "accepted_sha256": [
+      "77f13880457bca8d24706cc8d44b4df81ad2cdbc3e55a3a70f8098deb5dcc21c",
+      "055787a3ec1460af5f835aa2eaaece2206012d7c19e29332bea987e43bc268ce",
+      "0e5a7babdb0888ec360350347f6002a1095b5a9935d1493192d5c6b48926d264"
+    ],
+    "baseline_sha256": "77f13880457bca8d24706cc8d44b4df81ad2cdbc3e55a3a70f8098deb5dcc21c",
+    "patch_sha256": "65fc4d4ae10236eccc03c275618b71811360c720c3dac6acefcacdb5aef0c57c"
+  },
+  {
+    "path": "lib/services/level_lock_service.dart",
+    "accepted_sha256": [
+      "935ce3c877413bcc8f112ae559ee4127a65988c524332dc255f6c220cec291f2"
+    ],
+    "baseline_sha256": "935ce3c877413bcc8f112ae559ee4127a65988c524332dc255f6c220cec291f2",
+    "patch_sha256": "0ea00b5b142a28b0a5f272b193398222dc02a1f2fdc07ae475f149baad711d79"
+  },
+  {
+    "path": "lib/services/word_repository.dart",
+    "accepted_sha256": [
+      "bb473e57e819550f154d3cf080014bd1fade92b53b2b9702e2d06783bb5ccbad"
+    ],
+    "baseline_sha256": null,
+    "patch_sha256": "54339cb311461da3a05e412d62c3273ab6d7d0ae3f679a8fc065e627a5d41258"
+  },
+  {
+    "path": "lib/widgets/library_widgets.dart",
+    "accepted_sha256": [],
+    "baseline_sha256": null,
+    "patch_sha256": "83827fa7cfd98973c7d1d9a3e5f8ac834efaa8f321b487a8be4fad14b834dd31"
+  },
+  {
+    "path": "lib/widgets/word_widgets.dart",
+    "accepted_sha256": [
+      "be9eebd20b2be9cf3826eb6509401f1def3aeff509104fe66b35f713ed6b8c48",
+      "d28ecb6afcb11b675db70ec2288be3c74cc673b81b9f4d1460dedd87ef003922"
+    ],
+    "baseline_sha256": "be9eebd20b2be9cf3826eb6509401f1def3aeff509104fe66b35f713ed6b8c48",
+    "patch_sha256": "1723c6a7f7335f80f124ec584a3a537be01986137b957a7c640fe4ac602bc060"
+  },
+  {
+    "path": "test/english_examples_test.dart",
+    "accepted_sha256": [],
+    "baseline_sha256": null,
+    "patch_sha256": "e44c74e770b8ab6f43dac1ef0cd24b6dd0b4801eaaaea7423f173ddc830752a2"
+  },
+  {
+    "path": "tool/build_word_bank.py",
+    "accepted_sha256": [],
+    "baseline_sha256": null,
+    "patch_sha256": "9f9ed04148874333a18e6a3cc2d4b0622f3f6f23e7a931e6b09a585c6000289c"
+  }
+]

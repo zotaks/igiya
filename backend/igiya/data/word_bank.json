@@ -1,0 +1,288 @@
+{
+ "version": 1,
+ "note": "iGiya word bank: real Pangasinan entries that are NOT in the lessons yet. The app never shows them to learners. Each waits for a native speaker recording and a teacher decision (Teacher Dashboard -> Word bank: adopt into a lesson, or remove). Category is only a suggestion from the English meaning; the teacher can change it. Meanings and spellings come from the sources as published and still need a native speaker review.",
+ "sources": "Benton, R. A. (1971), as published in the Austronesian Comparative Dictionary (Blust, Trussel, Forkel & Smith), lexibank/acd, CC BY 4.0; Greenhill, Blust & Gray (2008), Austronesian Basic Vocabulary Database, lexibank/abvd (language 405), CC BY 4.0.",
+ "count": 28,
+ "words": [
+  {
+   "bank_id": 1,
+   "pangasinan": "lutda",
+   "syllables": "lut-da",
+   "stress": null,
+   "english": "to spit",
+   "category": "Action Words",
+   "source": "ABVD (CC BY 4.0)",
+   "source_ref": "lexibank/abvd form 405-36_tospit-1"
+  },
+  {
+   "bank_id": 2,
+   "pangasinan": "unlutda",
+   "syllables": "un-lut-da",
+   "stress": null,
+   "english": "to spit",
+   "category": "Action Words",
+   "source": "ABVD (CC BY 4.0)",
+   "source_ref": "lexibank/abvd form 405-36_tospit-2"
+  },
+  {
+   "bank_id": 3,
+   "pangasinan": "aman",
+   "syllables": "a-man",
+   "stress": null,
+   "english": "that",
+   "category": "Everyday Words",
+   "source": "ABVD (CC BY 4.0)",
+   "source_ref": "lexibank/abvd form 405-178_that-1"
+  },
+  {
+   "bank_id": 4,
+   "pangasinan": "andi",
+   "syllables": "an-di",
+   "stress": null,
+   "english": "no, not",
+   "category": "Everyday Words",
+   "source": "ABVD (CC BY 4.0)",
+   "source_ref": "lexibank/abvd form 405-195_nonot-1"
+  },
+  {
+   "bank_id": 5,
+   "pangasinan": "anto",
+   "syllables": "an-to",
+   "stress": null,
+   "english": "what?",
+   "category": "Everyday Words",
+   "source": "ABVD (CC BY 4.0)",
+   "source_ref": "lexibank/abvd form 405-188_what-1"
+  },
+  {
+   "bank_id": 6,
+   "pangasinan": "arum",
+   "syllables": "a-rum",
+   "stress": null,
+   "english": "other",
+   "category": "Everyday Words",
+   "source": "ABVD (CC BY 4.0)",
+   "source_ref": "lexibank/abvd form 405-190_other-1"
+  },
+  {
+   "bank_id": 7,
+   "pangasinan": "awey",
+   "syllables": "a-wey",
+   "stress": 1,
+   "english": "I don't know!",
+   "category": "Everyday Words",
+   "source": "Benton 1971 via ACD (CC BY 4.0)",
+   "source_ref": "lexibank/acd form 920-9a5fa23bf524bfffafb86320dd72038e-1"
+  },
+  {
+   "bank_id": 8,
+   "pangasinan": "ay",
+   "syllables": "ay",
+   "stress": null,
+   "english": "oh! (hesitation or surprise)",
+   "category": "Everyday Words",
+   "source": "Benton 1971 via ACD (CC BY 4.0)",
+   "source_ref": "lexibank/acd form 920-45379eef6de3410eed915ba1cf6a87a4-1"
+  },
+  {
+   "bank_id": 9,
+   "pangasinan": "aya",
+   "syllables": "a-ya",
+   "stress": null,
+   "english": "this",
+   "category": "Everyday Words",
+   "source": "ABVD (CC BY 4.0)",
+   "source_ref": "lexibank/abvd form 405-177_this-1"
+  },
+  {
+   "bank_id": 10,
+   "pangasinan": "dia",
+   "syllables": "di-a",
+   "stress": null,
+   "english": "at",
+   "category": "Everyday Words",
+   "source": "ABVD (CC BY 4.0)",
+   "source_ref": "lexibank/abvd form 405-173_at-1"
+  },
+  {
+   "bank_id": 11,
+   "pangasinan": "iner",
+   "syllables": "i-ner",
+   "stress": null,
+   "english": "where?",
+   "category": "Everyday Words",
+   "source": "ABVD (CC BY 4.0)",
+   "source_ref": "lexibank/abvd form 405-181_where-1"
+  },
+  {
+   "bank_id": 12,
+   "pangasinan": "insan",
+   "syllables": "in-san",
+   "stress": null,
+   "english": "and",
+   "category": "Everyday Words",
+   "source": "ABVD (CC BY 4.0)",
+   "source_ref": "lexibank/abvd form 405-192_and-2"
+  },
+  {
+   "bank_id": 13,
+   "pangasinan": "ka",
+   "syllables": "ka",
+   "stress": null,
+   "english": "you (one person, familiar)",
+   "category": "Everyday Words",
+   "source": "Benton 1971 via ACD (CC BY 4.0)",
+   "source_ref": "lexibank/acd form 920-09953030d07565b98b88ff8b19120f71-1"
+  },
+  {
+   "bank_id": 14,
+   "pangasinan": "kayo",
+   "syllables": "ka-yo",
+   "stress": 2,
+   "english": "you",
+   "category": "Everyday Words",
+   "source": "Benton 1971 via ACD (CC BY 4.0)",
+   "source_ref": "lexibank/acd form 920-6798f9129ac18f9c5b3cdfa7ccd4261d-1"
+  },
+  {
+   "bank_id": 15,
+   "pangasinan": "kuan",
+   "syllables": "ku-an",
+   "stress": 2,
+   "english": "it is said, they say",
+   "category": "Everyday Words",
+   "source": "Benton 1971 via ACD (CC BY 4.0)",
+   "source_ref": "lexibank/acd form 920-de5533405fbc9d44e95f74bf7c1c7b66-1"
+  },
+  {
+   "bank_id": 16,
+   "pangasinan": "no",
+   "syllables": "no",
+   "stress": null,
+   "english": "if",
+   "category": "Everyday Words",
+   "source": "ABVD (CC BY 4.0)",
+   "source_ref": "lexibank/abvd form 405-193_if-1"
+  },
+  {
+   "bank_id": 17,
+   "pangasinan": "oy",
+   "syllables": "oy",
+   "stress": null,
+   "english": "hey!",
+   "category": "Everyday Words",
+   "source": "Benton 1971 via ACD (CC BY 4.0)",
+   "source_ref": "lexibank/acd form 920-d1f31204c9afeaab39141321e4f23b8f-1"
+  },
+  {
+   "bank_id": 18,
+   "pangasinan": "panon",
+   "syllables": "pa-non",
+   "stress": null,
+   "english": "how?",
+   "category": "Everyday Words",
+   "source": "ABVD (CC BY 4.0)",
+   "source_ref": "lexibank/abvd form 405-194_how-1"
+  },
+  {
+   "bank_id": 19,
+   "pangasinan": "panon to",
+   "syllables": "pa-non to",
+   "stress": null,
+   "english": "how?",
+   "category": "Everyday Words",
+   "source": "ABVD (CC BY 4.0)",
+   "source_ref": "lexibank/abvd form 405-194_how-2"
+  },
+  {
+   "bank_id": 20,
+   "pangasinan": "si",
+   "syllables": "si",
+   "stress": null,
+   "english": "marker before a person's name",
+   "category": "Everyday Words",
+   "source": "Benton 1971 via ACD (CC BY 4.0)",
+   "source_ref": "lexibank/acd form 920-f084c9db35bd525f17cadc2be0ffbe4f-1"
+  },
+  {
+   "bank_id": 21,
+   "pangasinan": "sikami",
+   "syllables": "si-ka-mi",
+   "stress": null,
+   "english": "we",
+   "category": "Everyday Words",
+   "source": "ABVD (CC BY 4.0)",
+   "source_ref": "lexibank/abvd form 405-185_we-1"
+  },
+  {
+   "bank_id": 22,
+   "pangasinan": "sikara",
+   "syllables": "si-ka-ra",
+   "stress": null,
+   "english": "you, they",
+   "category": "Everyday Words",
+   "source": "ABVD (CC BY 4.0)",
+   "source_ref": "lexibank/abvd form 405-186_you-1"
+  },
+  {
+   "bank_id": 23,
+   "pangasinan": "sikato",
+   "syllables": "si-ka-to",
+   "stress": null,
+   "english": "he/she",
+   "category": "Everyday Words",
+   "source": "ABVD (CC BY 4.0)",
+   "source_ref": "lexibank/abvd form 405-184_heshe-1"
+  },
+  {
+   "bank_id": 24,
+   "pangasinan": "siopa",
+   "syllables": "si-o-pa",
+   "stress": null,
+   "english": "who?",
+   "category": "Everyday Words",
+   "source": "ABVD (CC BY 4.0)",
+   "source_ref": "lexibank/abvd form 405-189_who-1"
+  },
+  {
+   "bank_id": 25,
+   "pangasinan": "so",
+   "syllables": "so",
+   "stress": null,
+   "english": "marker before a thing (the)",
+   "category": "Everyday Words",
+   "source": "Benton 1971 via ACD (CC BY 4.0)",
+   "source_ref": "lexibank/acd form 920-46efa14566c44b7d9462809fec13a7a9-1"
+  },
+  {
+   "bank_id": 26,
+   "pangasinan": "tan",
+   "syllables": "tan",
+   "stress": null,
+   "english": "and",
+   "category": "Everyday Words",
+   "source": "ABVD (CC BY 4.0)",
+   "source_ref": "lexibank/abvd form 405-192_and-1"
+  },
+  {
+   "bank_id": 27,
+   "pangasinan": "kolaay punasan",
+   "syllables": "ko-la-ay pu-na-san",
+   "stress": 5,
+   "english": "place where towels are kept",
+   "category": "Places",
+   "source": "Benton 1971 via ACD (CC BY 4.0)",
+   "source_ref": "lexibank/acd form 920-21ce096ec0cfc66a567d4a95573461d4-1"
+  },
+  {
+   "bank_id": 28,
+   "pangasinan": "wala ed",
+   "syllables": "wa-la ed",
+   "stress": null,
+   "english": "in, inside",
+   "category": "Places",
+   "source": "ABVD (CC BY 4.0)",
+   "source_ref": "lexibank/abvd form 405-174_ininside-1"
+  }
+ ]
+}

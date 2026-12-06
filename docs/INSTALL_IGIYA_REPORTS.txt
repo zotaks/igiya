@@ -1,0 +1,29 @@
+iGiya v7 leaderboard, reports, and word pictures
+
+Use this patch with the pre-challenge iGiya v7 Consolidated Release.
+
+1. Extract the ZIP into the Flutter project folder containing pubspec.yaml.
+2. Copy the files in backend\igiya\api into C:\xampp\htdocs\igiya\api.
+   Copy the backend\igiya\images folder into C:\xampp\htdocs\igiya.
+   Use a merge copy so existing configuration, recordings and images are kept.
+3. Keep your existing database. This patch uses existing tables and fields.
+4. Run flutter pub get, then flutter analyze. Rebuild the APK using the
+   current API URL, or restart your Flutter Web build to test in the browser.
+
+Teacher Dashboard
+- Open Learners & reports > Leaderboard from a signed-in Teacher Dashboard.
+- Choose Daily, Weekly or Monthly. These show the current day, the week
+  starting Monday, and the current calendar month on the XAMPP server.
+- Export progress report downloads a formatted HTML file with the ISUdD logo.
+  Open it in a browser and use Print > Save as PDF for a PDF copy.
+- Open Content > Words and edit a word. Choose Upload picture or Replace
+  picture, select a JPG or PNG up to 2 MB, then press Save. Server photos
+  are available when the app can reach the host. Learners can reopen the
+  app to refresh the vocabulary. Existing bundled pictures remain available
+  on offline cards.
+
+Learner checks
+- Open the weekly leaderboard. Rank 4 onward appears below the podium.
+  Show more ranks is available when there are more than 25 ranked learners.
+- In Learn Words, guess the word before tapping Reveal word. Each new card
+  starts with its answer hidden.

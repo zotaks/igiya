@@ -1,0 +1,128 @@
+{
+ "dog.mp3": {
+  "sound": "dog barking",
+  "seconds": 3.5,
+  "esc50_clip": "2-114280-A-0.wav",
+  "original": "dogbarks.wav",
+  "author": "plingativator",
+  "source_url": "http://www.freesound.org/people/plingativator/sounds/114280/",
+  "license": "CC-BY"
+ },
+ "hen.mp3": {
+  "sound": "hen clucking",
+  "seconds": 3.37,
+  "esc50_clip": "2-120586-A-6.wav",
+  "original": "20110503_clucking.04.wav",
+  "author": "dobroide",
+  "source_url": "http://www.freesound.org/people/dobroide/sounds/120586/",
+  "license": "CC-BY"
+ },
+ "rooster.mp3": {
+  "sound": "rooster crowing",
+  "seconds": 1.87,
+  "esc50_clip": "3-149189-A-1.wav",
+  "original": "rooster cock-a-doodle-doo",
+  "author": "videog",
+  "source_url": "http://www.freesound.org/people/videog/sounds/149189/",
+  "license": "CC0"
+ },
+ "crow.mp3": {
+  "sound": "crow cawing",
+  "seconds": 3.5,
+  "esc50_clip": "4-188287-A-9.wav",
+  "original": "crow 1",
+  "author": "pepv",
+  "source_url": "http://www.freesound.org/people/pepv/sounds/188287/",
+  "license": "CC0"
+ },
+ "cat.mp3": {
+  "sound": "cat meowing",
+  "seconds": 0.97,
+  "esc50_clip": "5-256452-A-5.wav",
+  "original": "Cat meow",
+  "author": "philsapphire",
+  "source_url": "http://www.freesound.org/people/philsapphire/sounds/256452/",
+  "license": "CC0"
+ },
+ "kitten.mp3": {
+  "sound": "cat meowing (high, kitten-like)",
+  "seconds": 0.81,
+  "esc50_clip": "5-259169-A-5.wav",
+  "original": "CAT MEOW.wav",
+  "author": "xtrgamr",
+  "source_url": "http://www.freesound.org/people/xtrgamr/sounds/259169/",
+  "license": "CC-BY"
+ },
+ "birds.mp3": {
+  "sound": "birds singing",
+  "seconds": 3.5,
+  "esc50_clip": "2-122616-A-14.wav",
+  "original": "Song thrush (pevchiy drozd)",
+  "author": "urupin",
+  "source_url": "http://www.freesound.org/people/urupin/sounds/122616/",
+  "license": "CC0"
+ },
+ "crickets.mp3": {
+  "sound": "crickets chirping",
+  "seconds": 3.5,
+  "esc50_clip": "3-134802-A-13.wav",
+  "original": "barrage_of_crickets_chirping.wav",
+  "author": "ianjuby",
+  "source_url": "http://www.freesound.org/people/ianjuby/sounds/134802/",
+  "license": "CC0"
+ },
+ "pig.mp3": {
+  "sound": "pig squealing",
+  "seconds": 0.81,
+  "esc50_clip": "5-103420-A-2.wav",
+  "original": "Pig 6 (A).wav",
+  "author": "confusion_music",
+  "source_url": "http://www.freesound.org/people/confusion_music/sounds/103420/",
+  "license": "CC-BY"
+ },
+ "buzzing.mp3": {
+  "sound": "flying insect buzzing",
+  "seconds": 3.5,
+  "esc50_clip": "4-130891-A-7.wav",
+  "original": "Fly LOOP-01.wav",
+  "author": "toyoto",
+  "source_url": "http://www.freesound.org/people/toyoto/sounds/130891/",
+  "license": "CC-BY"
+ },
+ "cow.mp3": {
+  "sound": "cow mooing (bovine bellow)",
+  "seconds": 2.23,
+  "esc50_clip": "1-58277-A-3.wav",
+  "original": "Cow.wav",
+  "author": "Benboncan",
+  "source_url": "http://www.freesound.org/people/Benboncan/sounds/58277/",
+  "license": "CC-BY"
+ },
+ "mosquito.mp3": {
+  "sound": "mosquito / small insect whining in flight",
+  "seconds": 5.0,
+  "esc50_clip": "1-73585-A-7.wav",
+  "original": "ESC-50 clip (Piczak 2015)",
+  "author": "Freesound user (see source_url)",
+  "source_url": "https://freesound.org/s/73585/",
+  "license": "ESC-50 dataset, CC BY-NC 3.0 (check the clip page on Freesound before any commercial use)"
+ },
+ "frog.mp3": {
+  "sound": "frogs croaking",
+  "seconds": 5.0,
+  "esc50_clip": "4-154793-A-4.wav",
+  "original": "ESC-50 clip (Piczak 2015)",
+  "author": "Freesound user (see source_url)",
+  "source_url": "https://freesound.org/s/154793/",
+  "license": "ESC-50 dataset, CC BY-NC 3.0 (check the clip page on Freesound before any commercial use)"
+ },
+ "sheep.mp3": {
+  "sound": "sheep bleating",
+  "seconds": 5.0,
+  "esc50_clip": "1-196660-A-8.wav",
+  "original": "ESC-50 clip (Piczak 2015)",
+  "author": "Freesound user (see source_url)",
+  "source_url": "https://freesound.org/s/196660/",
+  "license": "ESC-50 dataset, CC BY-NC 3.0 (check the clip page on Freesound before any commercial use)"
+ }
+}

@@ -1,0 +1,418 @@
+{
+ "↩️": [
+  "pictures/right_arrow_curving_left.png"
+ ],
+ "☀️": [
+  "pictures/sun.png"
+ ],
+ "☁️": [
+  "pictures/cloud.png"
+ ],
+ "☂️": [
+  "pictures/umbrella.png"
+ ],
+ "⚡": [
+  "pictures/high_voltage.png"
+ ],
+ "⚽": [
+  "pictures/soccer_ball.png"
+ ],
+ "⛈️": [
+  "pictures/cloud_with_lightning_and_rain.png"
+ ],
+ "⛓️": [
+  "pictures/chains.png"
+ ],
+ "⛲": [
+  "pictures/fountain.png"
+ ],
+ "✉️": [
+  "pictures/envelope.png"
+ ],
+ "✋": [
+  "pictures/raised_hand_default.png"
+ ],
+ "✏️": [
+  "pictures/pencil.png"
+ ],
+ "⭐": [
+  "pictures/star.png"
+ ],
+ "🌃": [
+  "pictures/night_with_stars.png"
+ ],
+ "🌅": [
+  "pictures/sunrise.png"
+ ],
+ "🌇": [
+  "pictures/sunset.png"
+ ],
+ "🌉": [
+  "pictures/bridge_at_night.png"
+ ],
+ "🌊": [
+  "pictures/water_wave.png"
+ ],
+ "🌙": [
+  "pictures/crescent_moon.png"
+ ],
+ "🌤️": [
+  "pictures/sun_behind_small_cloud.png"
+ ],
+ "🌧️": [
+  "pictures/cloud_with_rain.png"
+ ],
+ "🌬️": [
+  "pictures/wind_face.png"
+ ],
+ "🌲": [
+  "pictures/evergreen_tree.png"
+ ],
+ "🌳": [
+  "pictures/deciduous_tree.png"
+ ],
+ "🌸": [
+  "pictures/cherry_blossom.png"
+ ],
+ "🌾": [
+  "pictures/sheaf_of_rice.png"
+ ],
+ "🍃": [
+  "pictures/leaf_fluttering_in_wind.png"
+ ],
+ "🍄": [
+  "pictures/mushroom.png"
+ ],
+ "🍅": [
+  "pictures/tomato.png"
+ ],
+ "🍆": [
+  "pictures/eggplant.png"
+ ],
+ "🍇": [
+  "pictures/grapes.png"
+ ],
+ "🍋‍🟩": [
+  "pictures/lime.png"
+ ],
+ "🍌": [
+  "pictures/banana.png"
+ ],
+ "🍎": [
+  "pictures/red_apple.png"
+ ],
+ "🍖": [
+  "pictures/meat_on_bone.png"
+ ],
+ "🍚": [
+  "pictures/cooked_rice.png"
+ ],
+ "🍞": [
+  "pictures/bread.png"
+ ],
+ "🍲": [
+  "pictures/pot_of_food.png"
+ ],
+ "🎋": [
+  "pictures/tanabata_tree.png"
+ ],
+ "🏠": [
+  "pictures/house.png"
+ ],
+ "🏡": [
+  "pictures/house_with_garden.png"
+ ],
+ "🏫": [
+  "pictures/school.png"
+ ],
+ "🏹": [
+  "pictures/bow_and_arrow.png"
+ ],
+ "🐀": [
+  "pictures/rat.png"
+ ],
+ "🐊": [
+  "pictures/crocodile.png"
+ ],
+ "🐌": [
+  "pictures/snail.png"
+ ],
+ "🐍": [
+  "pictures/snake.png"
+ ],
+ "🐐": [
+  "pictures/goat.png"
+ ],
+ "🐒": [
+  "pictures/monkey.png"
+ ],
+ "🐓": [
+  "pictures/rooster.png"
+ ],
+ "🐔": [
+  "pictures/chicken.png"
+ ],
+ "🐖": [
+  "pictures/pig.png"
+ ],
+ "🐟": [
+  "pictures/fish.png"
+ ],
+ "🐤": [
+  "pictures/baby_chick.png"
+ ],
+ "🐦": [
+  "pictures/bird.png"
+ ],
+ "🐦‍⬛": [
+  "pictures/blackbird.png"
+ ],
+ "🐱": [
+  "pictures/cat.png"
+ ],
+ "🐶": [
+  "pictures/dog.png"
+ ],
+ "👁️": [
+  "pictures/eye.png"
+ ],
+ "👂": [
+  "pictures/ear_default.png"
+ ],
+ "👃": [
+  "pictures/nose_default.png"
+ ],
+ "👄": [
+  "pictures/mouth.png"
+ ],
+ "👅": [
+  "pictures/tongue.png"
+ ],
+ "👋": [
+  "pictures/waving_hand_default.png"
+ ],
+ "👜": [
+  "pictures/handbag.png"
+ ],
+ "👟": [
+  "pictures/running_shoe.png"
+ ],
+ "👦": [
+  "pictures/boy_default.png"
+ ],
+ "👨‍👧": [
+  "pictures/man_default.png",
+  "pictures/girl_default.png"
+ ],
+ "👨‍👩‍👧": [
+  "pictures/man_default.png",
+  "pictures/woman_default.png",
+  "pictures/girl_default.png"
+ ],
+ "👩": [
+  "pictures/woman_default.png"
+ ],
+ "👩‍👧": [
+  "pictures/woman_default.png",
+  "pictures/girl_default.png"
+ ],
+ "👴": [
+  "pictures/old_man_default.png"
+ ],
+ "👵": [
+  "pictures/old_woman_default.png"
+ ],
+ "💍": [
+  "pictures/ring.png"
+ ],
+ "💡": [
+  "pictures/light_bulb.png"
+ ],
+ "💧": [
+  "pictures/droplet.png"
+ ],
+ "📚": [
+  "pictures/books.png"
+ ],
+ "🔎": [
+  "pictures/magnifying_glass_tilted_right.png"
+ ],
+ "🔥": [
+  "pictures/fire.png"
+ ],
+ "🕛": [
+  "pictures/twelve_oclock.png"
+ ],
+ "🕷️": [
+  "pictures/spider.png"
+ ],
+ "🕸️": [
+  "pictures/spider_web.png"
+ ],
+ "😊": [
+  "pictures/smiling_face_with_smiling_eyes.png"
+ ],
+ "😢": [
+  "pictures/crying_face.png"
+ ],
+ "😨": [
+  "pictures/fearful_face.png"
+ ],
+ "😩": [
+  "pictures/weary_face.png"
+ ],
+ "😮‍💨": [
+  "pictures/face_exhaling.png"
+ ],
+ "😳": [
+  "pictures/flushed_face.png"
+ ],
+ "😴": [
+  "pictures/sleeping_face.png"
+ ],
+ "🙋": [
+  "pictures/person_raising_hand_default.png"
+ ],
+ "🚢": [
+  "pictures/ship.png"
+ ],
+ "🚪": [
+  "pictures/door.png"
+ ],
+ "🚶": [
+  "pictures/person_walking_default.png"
+ ],
+ "🛁": [
+  "pictures/bathtub.png"
+ ],
+ "🛣️": [
+  "pictures/motorway.png"
+ ],
+ "🤗": [
+  "pictures/hugging_face.png"
+ ],
+ "🥚": [
+  "pictures/egg.png"
+ ],
+ "🥜": [
+  "pictures/peanuts.png"
+ ],
+ "🥥": [
+  "pictures/coconut.png"
+ ],
+ "🥫": [
+  "pictures/canned_food.png"
+ ],
+ "🥭": [
+  "pictures/mango.png"
+ ],
+ "🥵": [
+  "pictures/hot_face.png"
+ ],
+ "🥶": [
+  "pictures/cold_face.png"
+ ],
+ "🦀": [
+  "pictures/crab.png"
+ ],
+ "🦆": [
+  "pictures/duck.png"
+ ],
+ "🦇": [
+  "pictures/bat.png"
+ ],
+ "🦐": [
+  "pictures/shrimp.png"
+ ],
+ "🦑": [
+  "pictures/squid.png"
+ ],
+ "🦗": [
+  "pictures/cricket.png"
+ ],
+ "🦟": [
+  "pictures/mosquito.png"
+ ],
+ "🦴": [
+  "pictures/bone.png"
+ ],
+ "🦵": [
+  "pictures/leg_default.png"
+ ],
+ "🦶": [
+  "pictures/foot_default.png"
+ ],
+ "🦷": [
+  "pictures/tooth.png"
+ ],
+ "🧂": [
+  "pictures/salt.png"
+ ],
+ "🧑": [
+  "pictures/person_default.png"
+ ],
+ "🧑‍🤝‍🧑": [
+  "pictures/person_default.png",
+  "pictures/person_default.png"
+ ],
+ "🧒": [
+  "pictures/child_default.png"
+ ],
+ "🧠": [
+  "pictures/brain.png"
+ ],
+ "🧨": [
+  "pictures/firecracker.png"
+ ],
+ "🧭": [
+  "pictures/compass.png"
+ ],
+ "🧱": [
+  "pictures/brick.png"
+ ],
+ "🧹": [
+  "pictures/broom.png"
+ ],
+ "🩸": [
+  "pictures/drop_of_blood.png"
+ ],
+ "🪙": [
+  "pictures/coin.png"
+ ],
+ "🪟": [
+  "pictures/window.png"
+ ],
+ "🪡": [
+  "pictures/sewing_needle.png"
+ ],
+ "🪢": [
+  "pictures/knot.png"
+ ],
+ "🪥": [
+  "pictures/toothbrush.png"
+ ],
+ "🪨": [
+  "pictures/rock.png"
+ ],
+ "🪭": [
+  "pictures/folding_hand_fan.png"
+ ],
+ "🪱": [
+  "pictures/worm.png"
+ ],
+ "🪵": [
+  "pictures/wood.png"
+ ],
+ "🪶": [
+  "pictures/feather.png"
+ ],
+ "🪽": [
+  "pictures/wing.png"
+ ],
+ "🫁": [
+  "pictures/lungs.png"
+ ],
+ "🫘": [
+  "pictures/beans.png"
+ ]
+}

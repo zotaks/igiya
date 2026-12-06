@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>iGiya Recording Studio · Teacher</title>
+<link rel="stylesheet" href="studio.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="owl" aria-hidden="true">🦉</span><div><b>iGiya</b><small>Recording Studio · for teachers</small></div></div>
+  <button class="ghost" id="logoutBtn" hidden>Sign out</button>
+</header>
+
+<main class="links">
+  <section class="card" id="login">
+    <h1>Teacher sign-in</h1>
+    <p>Use your Teacher Dashboard name and secret key.</p>
+    <form id="loginForm">
+      <p><input id="name" autocomplete="username" placeholder="Teacher name" required></p>
+      <p><input id="passkey" type="password" autocomplete="current-password" placeholder="Secret key" required></p>
+      <button class="big primary" type="submit">Sign in</button>
+      <p class="status bad" id="loginMsg"></p>
+    </form>
+  </section>
+
+  <section id="panel" hidden>
+    <section class="card">
+      <h2>Progress</h2>
+      <p id="progressText">…</p>
+      <div class="bar"><span id="bar"></span></div>
+    </section>
+
+    <section class="card">
+      <h2>Make a link for the native speaker</h2>
+      <p>She opens the link on her phone or computer (Chrome or Safari), records, and every recording is saved here
+        at once. The link only allows recording: she can’t see the learners or change anything else.</p>
+      <form id="makeForm">
+        <p><input id="label" maxlength="40" placeholder="Speaker’s name, e.g. Lola Rosa" required></p>
+        <p><label>Link works for
+          <select id="days"><option value="3">3 days</option><option value="7">7 days</option>
+            <option value="14" selected>14 days</option><option value="30">30 days</option></select></label></p>
+        <button class="big primary" type="submit">Make the link</button>
+      </form>
+      <div id="newLink" hidden>
+        <p><b>Send this link to her</b> (it is shown only now; make a new one if you lose it):</p>
+        <p><input id="linkText" readonly></p>
+        <div class="controls">
+          <button class="big ghost" id="copyBtn">Copy</button>
+          <button class="big primary" id="shareBtn">Share…</button>
+        </div>
+        <p class="hint" id="httpsWarn"></p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Links</h2>
+      <div id="links"><p class="hint">No links yet.</p></div>
+    </section>
+
+    <section class="card">
+      <h2>Bring recordings to another copy of iGiya</h2>
+      <p>Recorded on an online copy? Download them here, then open this page on the school computer
+        (<code>http://localhost/igiya/record/teacher.html</code>) and add the ZIP. Words are matched by their spelling.</p>
+      <button class="big primary" id="downloadBtn">⬇ Download all recordings (ZIP)</button>
+      <p></p>
+      <label class="big ghost" style="display:block;text-align:center">⬆ Add recordings from a ZIP
+        <input type="file" id="zipFile" accept=".zip,application/zip" hidden></label>
+      <p class="status" id="zipMsg"></p>
+    </section>
+  </section>
+</main>
+
+<script src="jszip.min.js"></script>
+<script src="wav.js"></script>
+<script src="teacher.js"></script>
+</body>
+</html>

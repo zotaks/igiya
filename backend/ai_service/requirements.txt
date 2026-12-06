@@ -1,0 +1,10 @@
+# iGiya AI service (Meta MMS). Install PyTorch CPU first:
+#   pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+# (torchaudio is only needed for "sound like the recorded teacher", which loads kNN-VC from GitHub)
+fastapi>=0.110
+uvicorn>=0.29
+numpy>=1.24
+scipy>=1.10
+soundfile>=0.12
+transformers>=4.40
+praat-parselmouth>=0.4.4   # woman's voice for Giya (voice_style.py)

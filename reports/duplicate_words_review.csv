@@ -1,0 +1,47 @@
+word_id,headword,meaning,topic_id,recording,duplicate_group_size,proposed_action
+2,sira,fish,1,words/sira_20261108075442.wav,2,REVIEW: keep separate if different lesson or meaning; do not delete
+10883,sira,"to be cracked, split",192,words/sira_20261108075442.wav,2,REVIEW: keep separate if different lesson or meaning; do not delete
+7,lima,hand,2,words/lima_20261108075904.wav,2,REVIEW: keep separate if different lesson or meaning; do not delete
+29,lima,five,6,words/lima_20261108075904.wav,2,REVIEW: keep separate if different lesson or meaning; do not delete
+13,ugaw,child,3,,2,REVIEW: keep separate if different lesson or meaning; do not delete
+10023,ugaw,child,103,words/ugaw_20261108083041.wav,2,REVIEW: keep separate if different lesson or meaning; do not delete
+14,agew,sun / day,4,words/agew_20261108080248.wav,2,REVIEW: keep separate if different lesson or meaning; do not delete
+10137,agew,day,115,words/agew_20261108080248.wav,2,REVIEW: keep separate if different lesson or meaning; do not delete
+35,abong,house,7,words/abong_20261108081640.wav,2,REVIEW: keep separate if different lesson or meaning; do not delete
+10059,abong,"home, house, dwelling",107,words/abong_20261108081640.wav,2,REVIEW: keep separate if different lesson or meaning; do not delete
+10024,akulaw,wife,103,,2,REVIEW: keep separate if different lesson or meaning; do not delete
+10390,akulaw,old,143,words/akulaw_20261108111953.wav,2,REVIEW: keep separate if different lesson or meaning; do not delete
+10028,laki,"grandfather, granduncle",103,words/laki_20261108083800.wav,2,REVIEW: keep separate if different lesson or meaning; do not delete
+10471,laki,male,151,words/laki_20261108083800.wav,2,REVIEW: keep separate if different lesson or meaning; do not delete
+10062,kaban,"trunk for storing clothes, etc",107,words/kaban_20261108085103.wav,2,REVIEW: keep separate if different lesson or meaning; do not delete
+10610,kaban,cavan (a rice measure),165,words/kaban_20261108085103.wav,2,REVIEW: keep separate if different lesson or meaning; do not delete
+10100,sapin,shoes,111,words/sapin_20261108090602.wav,2,REVIEW: keep separate if different lesson or meaning; do not delete
+10260,sapin,saddle cloth,128,words/sapin_20261108090602.wav,2,REVIEW: keep separate if different lesson or meaning; do not delete
+10106,sago,fine comb,111,words/sago_20261108090811.wav,2,REVIEW: keep separate if different lesson or meaning; do not delete
+10377,sago,herbaceous plant the roots of which are cooked and eaten,141,words/sago_20261108090811.wav,2,REVIEW: keep separate if different lesson or meaning; do not delete
+10116,apo,term of respect used especially when addressing a priest,112,words/apo_20261108091105.wav,2,REVIEW: keep separate if different lesson or meaning; do not delete
+10213,apo,"grandchild, great-nephew",122,words/apo_20261108091105.wav,2,REVIEW: keep separate if different lesson or meaning; do not delete
+10180,agi,ouch,119,words/agi_20261108093514.wav,2,REVIEW: keep separate if different lesson or meaning; do not delete
+10212,agi,younger sibling or other person of same generation,122,words/agi_20261108093514.wav,2,REVIEW: keep separate if different lesson or meaning; do not delete
+10277,ansakket,stick rice,130,words/ansakket_20261108101425.wav,2,REVIEW: keep separate if different lesson or meaning; do not delete
+10445,ansakket,sticky rice,148,words/ansakket_20261108101425.wav,2,REVIEW: keep separate if different lesson or meaning; do not delete
+10282,pala,place for storing pillows and mats,131,words/pala_20261108101555.wav,2,REVIEW: keep separate if different lesson or meaning; do not delete
+10367,pala,coconut pith,140,words/pala_20261108101555.wav,2,REVIEW: keep separate if different lesson or meaning; do not delete
+10335,takeb,shoulder,137,words/takeb_20261113142423_4c320579f907.wav,2,REVIEW: keep separate if different lesson or meaning; do not delete
+10432,takeb,shoulder,147,words/takeb_20261108134710.wav,2,REVIEW: keep separate if different lesson or meaning; do not delete
+10386,dilat,stick out the tongue,142,words/dilat_20261108105515.wav,2,REVIEW: keep separate if different lesson or meaning; do not delete
+10896,dilat,to stick out the tongue,194,words/dilat_20261108105515.wav,2,REVIEW: keep separate if different lesson or meaning; do not delete
+10387,sikat,brush-like instrument for polishing floors,142,words/sikat_20261108130601.wav,2,REVIEW: keep separate if different lesson or meaning; do not delete
+11022,sikat,"brilliance, glitter, splendor",207,words/sikat_20261108130601.wav,2,REVIEW: keep separate if different lesson or meaning; do not delete
+10403,onat,"to spread, stretch",144,words/onat_20261108132245.wav,2,REVIEW: keep separate if different lesson or meaning; do not delete
+10476,onat,spread out,151,words/onat_20261108132245.wav,2,REVIEW: keep separate if different lesson or meaning; do not delete
+10481,sapsap,a kind of flat fish (slipmouth),152,,2,REVIEW: keep separate if different lesson or meaning; do not delete
+10674,sapsap,"to chip off, rasp",172,,2,REVIEW: keep separate if different lesson or meaning; do not delete
+10482,ngalngal,bellowing of a carabao or bull,152,words/ngalngal_20261108114221.wav,2,REVIEW: keep separate if different lesson or meaning; do not delete
+11056,ngalngal,crush something hard or brittle with the teeth,210,words/ngalngal_20261108114221.wav,2,REVIEW: keep separate if different lesson or meaning; do not delete
+10491,palar,lines on palm of hand,153,words/palar_20261113151154_bd7574bc0cb9.wav,2,REVIEW: keep separate if different lesson or meaning; do not delete
+10652,palar,"luck, fortune",169,,2,REVIEW: keep separate if different lesson or meaning; do not delete
+10605,bilang,to count,164,words/bilang_20261108145522.wav,2,REVIEW: keep separate if different lesson or meaning; do not delete
+10725,bilang,for example,177,words/bilang_20261108145522.wav,2,REVIEW: keep separate if different lesson or meaning; do not delete
+10659,paling,to turn,170,,2,REVIEW: keep separate if different lesson or meaning; do not delete
+10772,paling,turn,181,,2,REVIEW: keep separate if different lesson or meaning; do not delete

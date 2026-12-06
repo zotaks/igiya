@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>iGiya Recording Studio</title>
+<link rel="stylesheet" href="studio.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="owl" aria-hidden="true">🦉</span><div><b>iGiya</b><small>Recording Studio</small></div></div>
+  <div class="progress" id="progress" hidden>
+    <div class="bar"><span id="bar"></span></div>
+    <small id="counts"></small>
+  </div>
+</header>
+
+<main id="app">
+  <section class="card center" id="loading"><p>Opening the Recording Studio…</p></section>
+
+  <section class="card" id="error" hidden>
+    <h2>This link can’t be opened</h2>
+    <p id="errorText"></p>
+  </section>
+
+  <section class="card" id="welcome" hidden>
+    <div class="giya">🦉</div>
+    <h1>Salamat, <span id="speaker"></span>!</h1>
+    <p>Thank you for lending your voice to <b>iGiya</b>, a Pangasinan learning app for elementary pupils. The children
+      will hear your recordings when they learn each word.</p>
+    <ol>
+      <li>Find a <b>quiet room</b>. Hold the phone about a hand’s length from your mouth.</li>
+      <li>Tap the red <b>Record</b> button, say the word <b>once</b>, clearly and not too fast, the way you would say it to a child.</li>
+      <li>Tap <b>Stop</b>. Listen. If it sounds right, tap <b>Save</b>; if not, tap <b>Again</b>.</li>
+    </ol>
+    <p class="hint">Your recordings are saved straight into iGiya. You can stop any time and come back with the same link.</p>
+    <button class="big primary" id="startBtn">🎤 Allow the microphone and start</button>
+    <p class="hint" id="micHelp"></p>
+  </section>
+
+  <section id="studio" hidden>
+    <nav class="tabs">
+      <button class="tab active" data-tab="words">Words &amp; phrases <span id="tabWords"></span></button>
+      <button class="tab" data-tab="syllables">Syllables <span id="tabSyl"></span></button>
+    </nav>
+    <label class="toggle"><input type="checkbox" id="onlyTodo" checked> Show only what is not recorded yet</label>
+
+    <article class="card item" id="item">
+      <div class="meta"><span id="lesson"></span><span id="position"></span></div>
+      <div class="picture" id="picture"></div>
+      <div class="word" id="word"></div>
+      <div class="syllables" id="syllables"></div>
+      <div class="meaning" id="meaning"></div>
+      <div class="tip" id="tip"></div>
+
+      <div class="meter" aria-hidden="true"><span id="meter"></span></div>
+      <div class="controls" id="controls">
+        <button class="big record" id="recBtn">● Record</button>
+      </div>
+      <div class="controls" id="review" hidden>
+        <button class="big ghost" id="againBtn">↺ Again</button>
+        <button class="big primary" id="saveBtn">✓ Save</button>
+      </div>
+      <audio id="player" controls hidden></audio>
+      <p class="status" id="status" role="status"></p>
+      <div class="nav">
+        <button class="ghost" id="prevBtn">← Back</button>
+        <button class="ghost" id="savedBtn" hidden>▶ My saved recording</button>
+        <button class="ghost" id="skipBtn">Skip →</button>
+      </div>
+    </article>
+
+    <details class="card list">
+      <summary>All <span id="listName">words</span> (tap one to record it)</summary>
+      <div id="list"></div>
+    </details>
+  </section>
+
+  <section class="card center" id="done" hidden>
+    <div class="giya">🎉</div>
+    <h1>All done here!</h1>
+    <p>Every item in this list is recorded. Maraming salamat! You can switch to the other tab, or untick
+      “Show only what is not recorded yet” to listen again or re-record.</p>
+  </section>
+</main>
+
+<script src="wav.js"></script>
+<script src="studio.js"></script>
+</body>
+</html>

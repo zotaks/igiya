@@ -1,0 +1,18 @@
+# iGiya web folder security (Apache / XAMPP)
+# No folder listings (nobody can browse the files)
+Options -Indexes
+
+# Hide files that are not web pages
+<FilesMatch "\.(sql|md|bak|log|ini|sh|dart)$">
+  Require all denied
+</FilesMatch>
+<FilesMatch "^\.">
+  Require all denied
+</FilesMatch>
+
+# Extra security headers for the web pages
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "DENY"
+  Header always set Referrer-Policy "no-referrer"
+</IfModule>

@@ -1,0 +1,6 @@
+AddType audio/wav .wav
+<IfModule mod_headers.c>
+    <FilesMatch "\.wav$">
+        Header always set Access-Control-Allow-Origin "*"
+    </FilesMatch>
+</IfModule>

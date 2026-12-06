@@ -1,0 +1,3 @@
+# Optional: only needed if "facebook/mms-tts-pag" can't be loaded with transformers.
+# Uses the original MMS-TTS files (https://dl.fbaipublicfiles.com/mms/tts/pag.tar.gz).
+ttsmms==0.7

@@ -1,0 +1,18 @@
+{
+ "note": "Real recorded animal sounds (not AI voices) for Learn Words. Key = the Pangasinan word as in the word list. Sources and licenses: CREDITS.json (ESC-50, Piczak 2015; clips from Freesound, CC0 / CC BY). Add more: put the recording in this folder and a line here. Ready, not yet linked (no checked Pangasinan word in the list yet): frog.mp3, sheep.mp3, cow.mp3. Add the word in Teacher Dashboard and a line here, e.g. \"<word>\": \"frog.mp3\".",
+ "sounds": {
+  "aso": "dog.mp3",
+  "manok": "hen.mp3",
+  "lalong": "rooster.mp3",
+  "owak": "crow.mp3",
+  "pusa": "cat.mp3",
+  "koting": "kitten.mp3",
+  "taras": "birds.mp3",
+  "uni": "birds.mp3",
+  "koryat": "crickets.mp3",
+  "belek": "pig.mp3",
+  "akot": "buzzing.mp3",
+  "ngalngal": "cow.mp3",
+  "ageyet": "mosquito.mp3"
+ }
+}

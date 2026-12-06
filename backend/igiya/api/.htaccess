@@ -1,0 +1,5 @@
+# config.php, db.php, auth.php, progress_lib.php and levels_lib.php are only included by other files,
+# never opened directly.
+<FilesMatch "^(config|db|auth|progress_lib|levels_lib|game_lib|words_lib|syllables_lib|recordings_lib)\.php$">
+  Require all denied
+</FilesMatch>

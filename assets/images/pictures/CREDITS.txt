@@ -1,0 +1,4 @@
+Word pictures in this folder: Fluent UI Emoji (3D style), Copyright (c) Microsoft Corporation,
+https://github.com/microsoft/fluentui-emoji, MIT license (LICENSE_fluentui_emoji.txt in this folder).
+Copied unchanged (256 x 256 PNG); file names shortened. The credit is also shown in the app (Settings, at the bottom).
+Photos a teacher adds (Teacher Dashboard -> Words, or igiya/images/words/) are shown first.

@@ -1,0 +1,6 @@
+# Word images are public learning resources and can be used by Flutter Web.
+Options -Indexes
+<IfModule mod_headers.c>
+  Header always set Access-Control-Allow-Origin "*"
+  Header always set X-Content-Type-Options "nosniff"
+</IfModule>

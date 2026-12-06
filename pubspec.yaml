@@ -1,0 +1,61 @@
+name: igiya_alpha
+description: "iGiya: An AI-Assisted Pangasinan Language Learning Application with Word and Voice Recognition."
+publish_to: 'none'
+
+version: 1.3.12+22
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Talks to the PHP/MySQL backend (XAMPP)
+  http: ^1.2.2
+  # Remembers the logged-in student and answers waiting to be synced
+  shared_preferences: ^2.3.2
+  # "Listen" buttons: reads words aloud when no recording is available
+  flutter_tts: ^4.2.0
+  # "Say It!": speech recognition to check the child's pronunciation
+  speech_to_text: ^7.0.0
+  # Plays native-speaker recordings from assets/audio/ and the Meta MMS Pangasinan voice
+  audioplayers: ^6.1.0
+  # Say It! with Meta MMS: records the child's voice (16 kHz WAV) for the pronunciation score
+  record: ^6.0.0
+  # Teacher reports: opens downloads in the browser
+  url_launcher: ^6.3.1
+  image_picker: ^1.1.2
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/data/
+    - assets/audio/
+    - assets/audio/words/
+    - assets/audio/mms/
+    - assets/audio/animals/
+    - assets/images/
+    - assets/images/pictures/
+
+  fonts:
+    - family: Fredoka
+      fonts:
+        - asset: assets/fonts/Fredoka-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Fredoka-Bold.ttf
+          weight: 700
+    - family: Nunito
+      fonts:
+        - asset: assets/fonts/Nunito-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Nunito-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Nunito-ExtraBold.ttf
+          weight: 800

@@ -1,0 +1,6 @@
+# The developer tools only open on the XAMPP computer itself.
+Require local
+# Not through a tunnel (Cloudflare Tunnel / ngrok also connect from this computer).
+<If "-n req('CF-Connecting-IP') || -n req('X-Forwarded-For') || -n req('CF-Ray')">
+  Require all denied
+</If>
